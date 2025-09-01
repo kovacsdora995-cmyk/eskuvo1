@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dóri & Kristóf Esküvője</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f7e8e3;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            color: #b34747;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        section {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #b34747;
+            border-bottom: 2px solid #f7e8e3;
+            padding-bottom: 5px;
+        }
+        .info {
+            margin-bottom: 30px;
+        }
+        a {
+            color: #b34747;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input, select, textarea, button {
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #b34747;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #942f36;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f7e8e3;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dóri & Kristóf</h1>
+        <p>Esküvőnk – 2026.05.08.</p>
+    </header>
+
+    <section>
+        <div class="info">
+            <h2>Ceremónia</h2>
+            <p>Helyszín: Pécsi Székesegyház</p>
+            <iframe src="https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=P%C3%A9csi+Sz%C3%A9kesegyh%C3%A1z" allowfullscreen></iframe>
+        </div>
+
+        <div class="info">
+            <h2>Lakodalom</h2>
+            <p>Helyszín: Gálffy Birtok</p>
+            <iframe src="https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=G%C3%A1lffy+Birtok" allowfullscreen></iframe>
+        </div>
+
+        <div class="info">
+            <h2>Dress code</h2>
+            <p>Kérjük, öltözzetek <strong>fehérbe</strong>, a <strong>piros</strong> szín kerülendő.</p>
+        </div>
+
+        <div class="info">
+            <h2>RSVP</h2>
+            <form action="https://formspree.io/f/your-form-id" method="POST">
+                <input type="text" name="name" placeholder="Neved" required>
+                <input type="email" name="email" placeholder="E-mail címed" required>
+                <select name="attending" required>
+                    <option value="">Részt veszel?</option>
+                    <option value="igen">Igen</option>
+                    <option value="nem">Nem</option>
+                </select>
+                <textarea name="message" placeholder="Üzenet nekünk (opcionális)"></textarea>
+                <button type="submit">Küldés</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Várunk titeket szeretettel! ❤️</p>
+    </footer>
+
+</body>
+</html>
